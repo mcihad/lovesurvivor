@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# Love2D build artifacts
+*.love
+*.exe
+*.app
+*.dmg
+build/
+dist/
+.build/
